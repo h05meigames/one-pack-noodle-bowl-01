@@ -1,0 +1,6 @@
+# Kit artifacts (downloaded competition kit) — never committed to the entry repo.
+kit.tar.gz
+kit.json
+u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4-kit/
+# Local test output
+out/
